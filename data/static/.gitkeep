@@ -1,0 +1,4 @@
+# 此目录存放预置离线数据
+# - macro_trends_cache.csv    : 预采集的 Google Trends 宏观趋势
+# - kaggle_amazon_dataset.csv : Kaggle 开源电商数据集
+# - country_codes.json        : 区域→国家代码映射表

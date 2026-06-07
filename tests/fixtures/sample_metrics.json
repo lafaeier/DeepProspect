@@ -1,0 +1,35 @@
+{
+  "query_category": "儿童玩具",
+  "countries": [
+    {
+      "country_code": "ID",
+      "country_name": "印尼",
+      "saturation_score": 85.0,
+      "competition_score": 45.0,
+      "ltv_score": 70.0,
+      "composite_score": 72.0,
+      "data_quality": "full"
+    },
+    {
+      "country_code": "VN",
+      "country_name": "越南",
+      "saturation_score": 72.0,
+      "competition_score": 30.0,
+      "ltv_score": 55.0,
+      "composite_score": 68.0,
+      "data_quality": "partial"
+    },
+    {
+      "country_code": "TH",
+      "country_name": "泰国",
+      "saturation_score": 40.0,
+      "competition_score": 55.0,
+      "ltv_score": 35.0,
+      "composite_score": 43.0,
+      "data_quality": "full"
+    }
+  ],
+  "calculation_metadata": {
+    "weights": {"saturation": 0.45, "competition": 0.35, "ltv": 0.20}
+  }
+}

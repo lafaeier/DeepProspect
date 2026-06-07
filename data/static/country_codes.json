@@ -1,0 +1,38 @@
+{
+  "region_to_countries": {
+    "全球": ["US", "DE", "GB", "JP", "CN", "IN", "BR", "ID", "FR", "IT", "ES", "CA", "AU", "KR", "MX", "TR", "SA", "AE"],
+    "北美": ["US", "CA", "MX"],
+    "西欧": ["DE", "GB", "FR", "IT", "ES", "NL", "BE", "SE"],
+    "东亚": ["JP", "KR", "CN"],
+    "东南亚": ["ID", "TH", "VN", "PH", "MY", "SG"],
+    "中东": ["SA", "AE", "QA", "KW", "OM"],
+    "南美": ["BR", "AR", "CL", "CO", "PE"],
+    "南亚": ["IN", "PK", "BD"],
+    "大洋洲": ["AU", "NZ"],
+    "非洲": ["ZA", "NG", "KE", "EG"]
+  },
+  "country_names": {
+    "US": "美国", "CA": "加拿大", "MX": "墨西哥",
+    "DE": "德国", "GB": "英国", "FR": "法国", "IT": "意大利",
+    "ES": "西班牙", "NL": "荷兰", "BE": "比利时", "SE": "瑞典",
+    "JP": "日本", "KR": "韩国", "CN": "中国",
+    "ID": "印尼", "TH": "泰国", "VN": "越南", "PH": "菲律宾",
+    "MY": "马来西亚", "SG": "新加坡",
+    "IN": "印度", "PK": "巴基斯坦", "BD": "孟加拉国",
+    "BR": "巴西", "AR": "阿根廷", "CL": "智利", "CO": "哥伦比亚", "PE": "秘鲁",
+    "AU": "澳大利亚", "NZ": "新西兰",
+    "SA": "沙特", "AE": "阿联酋", "QA": "卡塔尔", "KW": "科威特", "OM": "阿曼",
+    "ZA": "南非", "NG": "尼日利亚", "KE": "肯尼亚", "EG": "埃及",
+    "TR": "土耳其"
+  },
+  "country_to_language": {
+    "US": "en", "CA": "en", "GB": "en", "AU": "en", "NZ": "en",
+    "DE": "de", "FR": "fr", "IT": "it", "ES": "es", "MX": "es",
+    "AR": "es", "CL": "es", "CO": "es", "PE": "es",
+    "NL": "nl", "SE": "sv", "JP": "ja", "KR": "ko", "CN": "zh",
+    "ID": "id", "TH": "th", "VN": "vi", "PH": "en", "MY": "ms", "SG": "en",
+    "IN": "en", "PK": "en", "BD": "en", "BR": "pt",
+    "SA": "ar", "AE": "ar", "QA": "ar", "KW": "ar", "OM": "ar",
+    "ZA": "en", "NG": "en", "KE": "en", "EG": "ar", "TR": "tr"
+  }
+}

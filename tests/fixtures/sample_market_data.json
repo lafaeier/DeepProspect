@@ -1,0 +1,45 @@
+{
+  "query": {
+    "category": "儿童玩具",
+    "category_en": "kids toys",
+    "regions": ["东南亚"],
+    "country_codes": ["ID", "TH", "VN"],
+    "search_terms": [],
+    "category_type": "general",
+    "raw_input": "分析儿童玩具在东南亚的市场"
+  },
+  "macro_trends": [
+    {"country_code": "ID", "keyword": "kids toys", "date": "2024-06-01T00:00:00", "interest_value": 80},
+    {"country_code": "ID", "keyword": "kids toys", "date": "2024-07-01T00:00:00", "interest_value": 85},
+    {"country_code": "ID", "keyword": "kids toys", "date": "2024-08-01T00:00:00", "interest_value": 90},
+    {"country_code": "TH", "keyword": "kids toys", "date": "2024-06-01T00:00:00", "interest_value": 60},
+    {"country_code": "TH", "keyword": "kids toys", "date": "2024-07-01T00:00:00", "interest_value": 55},
+    {"country_code": "TH", "keyword": "kids toys", "date": "2024-08-01T00:00:00", "interest_value": 50},
+    {"country_code": "VN", "keyword": "kids toys", "date": "2024-06-01T00:00:00", "interest_value": 70},
+    {"country_code": "VN", "keyword": "kids toys", "date": "2024-07-01T00:00:00", "interest_value": 75},
+    {"country_code": "VN", "keyword": "kids toys", "date": "2024-08-01T00:00:00", "interest_value": 72}
+  ],
+  "micro_competition": [
+    {"country_code": "ID", "asin": "B001", "title": "Kids Building Blocks Set", "price": 15.99, "review_count": 1200, "rating": 4.5, "seller_id": "S1", "category_path": "Toys"},
+    {"country_code": "ID", "asin": "B002", "title": "Kids Puzzle Game", "price": 9.99, "review_count": 800, "rating": 4.2, "seller_id": "S2", "category_path": "Toys"},
+    {"country_code": "ID", "asin": "B003", "title": "Kids Toy Car", "price": 25.00, "review_count": 3000, "rating": 4.8, "seller_id": "S1", "category_path": "Toys"},
+    {"country_code": "ID", "asin": "B004", "title": "Kids Doll House", "price": 45.00, "review_count": 500, "rating": 4.0, "seller_id": "S3", "category_path": "Toys"},
+    {"country_code": "ID", "asin": "B005", "title": "Kids Art Set", "price": 12.50, "review_count": 600, "rating": 4.3, "seller_id": "S2", "category_path": "Toys"},
+    {"country_code": "TH", "asin": "B006", "title": "Kids Building Blocks Set", "price": 18.00, "review_count": 200, "rating": 4.0, "seller_id": "S4", "category_path": "Toys"},
+    {"country_code": "TH", "asin": "B007", "title": "Kids Puzzle Game", "price": 11.00, "review_count": 150, "rating": 3.8, "seller_id": "S5", "category_path": "Toys"},
+    {"country_code": "TH", "asin": "B008", "title": "Dog Toy Ball", "price": 5.00, "review_count": 50, "rating": 4.0, "seller_id": "S6", "category_path": "Pet"},
+    {"country_code": "VN", "asin": "B009", "title": "Kids Building Blocks Set", "price": 14.00, "review_count": 400, "rating": 4.2, "seller_id": "S7", "category_path": "Toys"},
+    {"country_code": "VN", "asin": "B010", "title": "Kids Puzzle Game", "price": 8.50, "review_count": 300, "rating": 4.1, "seller_id": "S8", "category_path": "Toys"}
+  ],
+  "qualitative_insights": [
+    {"country_code": "ID", "source": "reddit", "content": "Indonesian parents are buying more educational kids toys. Many repurchase building blocks as kids grow.", "signals": ["repurchase", "educational"], "sentiment": "positive", "relevance_score": 0.9},
+    {"country_code": "ID", "source": "rag", "content": "Indonesia toy market growing 15% YoY, driven by rising middle class and subscription box services.", "signals": ["subscription", "growing"], "sentiment": "positive", "relevance_score": 0.8},
+    {"country_code": "TH", "source": "news", "content": "Thailand toy imports declined slightly amid inflation concerns.", "signals": ["declining"], "sentiment": "negative", "relevance_score": 0.6},
+    {"country_code": "VN", "source": "rag", "content": "Vietnam toy market emerging, young population with high birth rate creates demand.", "signals": ["emerging"], "sentiment": "positive", "relevance_score": 0.7}
+  ],
+  "fetch_metadata": {
+    "stream_a": "primary",
+    "stream_b": "primary",
+    "stream_c": "primary"
+  }
+}

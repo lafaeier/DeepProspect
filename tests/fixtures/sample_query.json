@@ -1,0 +1,16 @@
+{
+  "category": "儿童玩具",
+  "category_en": "kids toys",
+  "regions": ["东南亚"],
+  "country_codes": ["ID", "TH", "VN", "PH", "MY", "SG"],
+  "search_terms": [
+    {"language": "en", "term": "kids toys", "country_code": "ID"},
+    {"language": "en", "term": "kids toys", "country_code": "TH"},
+    {"language": "en", "term": "kids toys", "country_code": "VN"},
+    {"language": "en", "term": "kids toys", "country_code": "PH"},
+    {"language": "en", "term": "kids toys", "country_code": "MY"},
+    {"language": "en", "term": "kids toys", "country_code": "SG"}
+  ],
+  "category_type": "general",
+  "raw_input": "分析儿童玩具在东南亚的市场"
+}

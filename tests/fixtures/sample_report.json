@@ -1,0 +1,25 @@
+{
+  "title": "儿童玩具 — 全球市场潜力分析报告",
+  "generated_at": "2024-06-01T12:00:00",
+  "summary": "本次分析覆盖3个国家/区域。印尼以综合潜力72.0分位居第一，越南68.0分紧随其后，泰国43.0分排名第三。东南亚市场整体呈现供不应求态势，建议优先布局印尼和越南。",
+  "country_analyses": [
+    {
+      "country_code": "ID",
+      "country_name": "印尼",
+      "metrics": {
+        "country_code": "ID",
+        "country_name": "印尼",
+        "saturation_score": 85.0,
+        "competition_score": 45.0,
+        "ltv_score": 70.0,
+        "composite_score": 72.0,
+        "data_quality": "full"
+      },
+      "llm_analysis": "印尼市场儿童玩具需求旺盛...",
+      "radar_chart_path": "",
+      "recommendations": ["优先进入印尼市场", "关注订阅制模式"]
+    }
+  ],
+  "ranking_chart_path": "",
+  "top_picks": ["印尼", "越南"]
+}
